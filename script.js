@@ -12,3 +12,4 @@ const studentInfo ={
 
 console.log(result);
 console.log(studentInfo);
+
